@@ -1,2 +1,3 @@
 # godzilla-
 自用工具仓库
+一款Godzilla插件可以很方便的将jmg等工具生成的base64Class 加载到当前godzila连接的目标主机中。
